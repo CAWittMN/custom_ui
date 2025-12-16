@@ -1,0 +1,7 @@
+<div id="custom-ui-app"></div>
+<span id="test-footer">THIS IS A TEST</span>
+{% if bundle_path %}
+<script type="module" src="{{ bundle_path }}"></script>
+{% else %}
+<p style="color: red">Bundle path is not available.</p>
+{% endif %}

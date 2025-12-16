@@ -1,0 +1,10 @@
+{
+  "name": "custom_ui",
+  "title": "Custom UI",
+  "doctype": "Page",
+  "module": "Custom UI",
+  "standard": "Yes",
+  "type": "Single",
+  "content": "",
+  "icon": "octicon octicon-screen-full"
+}
